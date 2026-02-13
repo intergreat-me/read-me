@@ -106,13 +106,13 @@ But that being said, being able to spit out one idea a day and using prompt to p
 
 ---
 
-## Building the Infrastructure: integrate.me and porkbun.sh
+## Building the Infrastructure: intergreat.me and porkbun.sh
 
 And now let me shift to another topic, obviously closely related. Things that are missing in this pipeline today are MCPs that allow AI agents to complete this lifecycle. For example, I still need a human to register a domain and pay for it and choose it, maybe. I still need a human to set up the DevOps and the hosting, whether it's the web hosting, the app hosting, or a cloud service that provides both. Whether it's a database or an in-memory service or a cloud function or an email-sending service, I still need to set up all these peripheral software SaaS utilities. Most of them just need configuration and payment. Things that can be done with a keyboard and a mouse.
 
 So I've started building my own set of MCPs that allow me to have great AX to services that I need so that my next agent is able to create software and publish it and pay for it.
 
-And my first of these MCPs, as I'm speaking today, is a registrar. So the ability to pick a domain, register it and pay for it, and then alter the DNS so that you can point to it. And that's a step that I wanted to do. It no longer requires a human. And all of these are part of my integrate.me. That's actually spelled I-N-T-E-R, G-R-E-A-T: intergreat.me. It's a wordplay.
+And my first of these MCPs, as I'm speaking today, is a registrar. So the ability to pick a domain, register it and pay for it, and then alter the DNS so that you can point to it. And that's a step that I wanted to do. It no longer requires a human. And all of these are part of my intergreat.me. That's actually spelled I-N-T-E-R, G-R-E-A-T: intergreat.me. It's a wordplay.
 
 The first one is porkbun.sh, which is, I don't know if you know, porkbun.com, which is one of my favorite domain registration websites. It's simple. It's fast. It's cheap. And it's nothing like GoDaddy. Thank God. It had an API. I've been using it for years. And it was just the perfect sample to convert. And I can also pre-top it up. So payment is coming up with another MCP. So I can top up my Porkbun account and then use my porkbun.sh MCP to basically register things.
 
